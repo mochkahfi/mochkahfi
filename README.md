@@ -2,14 +2,18 @@
   <img src="banner.jpg" width="100%" alt="Moch Kahfi" />
 </p>
 
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=9D7BFF&center=true&vCenter=true&width=500&lines=Halo%2C+saya+Kahfi+%F0%9F%91%8B;+Terus belajar,; berkarya,; dan berkembang!" alt="Perkenalan" />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=9D7BFF&center=true&vCenter=true&width=500&lines=Halo%2C+saya+Kahfi+%F0%9F%91%8B;%3B+Terus+belajar%2C;%3B+berkarya%2C;%3B+dan+berkembang!"
+    alt="Perkenalan"
+  />
 </p>
+
 
 Hai!, Nama saya Muhammad Kahfi, Saya seorang self-taught creative enthusiast yang memiliki ketertarikan di bidang dunia digital.
 
 Saya senang mengeksplorasi ide, mempelajari teknologi baru, serta menggabungkan kreativitas dan teknologi untuk menciptakan karya dan solusi digital.
-
 Terus belajar, berkarya, dan berkembang!
 ## Bahasa dan tools
 
